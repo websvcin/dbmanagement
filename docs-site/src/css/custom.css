@@ -1,0 +1,10 @@
+:root {
+  --ifm-color-primary: #0f766e;
+  --ifm-color-primary-dark: #0d6b64;
+  --ifm-color-primary-darker: #0c6560;
+  --ifm-color-primary-darkest: #0a5350;
+  --ifm-color-primary-light: #11837a;
+  --ifm-color-primary-lighter: #12897f;
+  --ifm-color-primary-lightest: #16a99c;
+  --ifm-code-font-size: 95%;
+}
