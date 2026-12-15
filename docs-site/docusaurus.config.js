@@ -61,6 +61,7 @@ const config = {
             { label: 'GitHub', href: 'https://github.com/websvcin/dbmanagement' },
             { label: 'NuGet: WebSvc.DbManagement', href: 'https://www.nuget.org/packages/WebSvc.DbManagement' },
             { label: 'SqLiteDb docs', href: 'https://websvcin.github.io/sqlitedb/' },
+            { label: 'SuiteApp docs', href: 'https://websvcin.github.io/suite-apps/' },
             { label: 'LoginLink docs', href: 'https://websvcin.github.io/loginlink/' },
             { label: 'CrudApi docs', href: 'https://websvcin.github.io/crudapi/' },
             { label: 'PayLink docs', href: 'https://websvcin.github.io/paylink/' },
