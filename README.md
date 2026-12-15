@@ -6,7 +6,7 @@
 
 📖 **[Documentation](https://websvcin.github.io/dbmanagement/)** · 📦 **[NuGet](https://www.nuget.org/packages/WebSvc.DbManagement)** · 🧩 Family: [SqLiteDb](https://websvcin.github.io/sqlitedb/) · [LoginLink](https://websvcin.github.io/loginlink/) · [CrudApi](https://websvcin.github.io/crudapi/) · [PayLink](https://websvcin.github.io/paylink/)
 
-> **Pre-release (0.1.0-alpha.1).** SQLite databases are tested against a real SqLiteDb service. MySQL, PostgreSQL, SQL Server, Plesk, cPanel and LoginLink are covered by automated tests that use simulated servers. Try it on a test server first.
+> **Pre-release (0.1.0-alpha.2).** SQLite databases are tested against a real SqLiteDb service. MySQL, PostgreSQL, SQL Server, Plesk, cPanel and LoginLink are covered by automated tests that use simulated servers. Try it on a test server first.
 
 This repository holds the **documentation**. The package is on NuGet.
 

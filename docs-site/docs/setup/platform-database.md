@@ -27,4 +27,4 @@ If you run more than one copy of the app, use MySQL. See [Self-hosting](../opera
 
 ## Protected
 
-When the platform database was created on a host, it is listed under **Databases** as the built-in product *DbManagement* so you can see where it is and how large it is. It cannot be deleted, purged or rotated from the console or API. Showing its password needs a reason and your sign-in password again, and is audited.
+When the platform database was created on a host, it is listed under **Databases** as the built-in product *DbManagement* so you can see where it is and how large it is. It cannot be deleted, purged or rotated from the console or API. Showing its password needs a reason, and is audited.

@@ -52,7 +52,7 @@ Every answer is explained in [Errors](../api-reference/errors).
 
 ## Signing in
 
-**I forgot the owner's password.** There is no reset by email. People who sign in through LoginLink as admins can keep working. Keep this password in a password manager.
+**I forgot the owner's password.** Choose **Forgot your password or user name?** on the sign-in page. It writes a one-time code to a file on the server. See [The local owner](../sign-in/local-owner.md).
 
 **Sign-in is refused even with the right password.** Five wrong passwords lock that name at your address for ten minutes.
 

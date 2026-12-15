@@ -34,4 +34,8 @@ After that the product works by itself through the [API](../api-reference/overvi
 
 ## When it asks for your password again
 
-Showing or changing a database password, making or renewing a platform key, opening a server's panel, moving a database and restoring a backup ask you to prove it is you. The local owner types the sign-in password. Someone who signed in through LoginLink must have done so in the last 15 minutes: sign out and in again if not.
+Normally it doesn't. While you are signed in you can make and renew keys, show or change a database password, open a server's panel and move a database. Anyone who uses your unlocked screen can do the same, so lock your computer or sign out when you leave it.
+
+To be asked again after a while, set [`ConfirmMinutes`](../operations/configuration.md). The local owner then types the sign-in password; someone who signed in through LoginLink signs out and in again.
+
+Restoring a backup always asks the local owner for the password.

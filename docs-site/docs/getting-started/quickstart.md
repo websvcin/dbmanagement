@@ -47,7 +47,7 @@ warn: WebSvc.DbManagement.Setup.SetupCodeService[0]
 
 ## 2. Set up SqLiteDb
 
-Open `http://localhost:5050/sqlitedb`, enter **its** setup code, choose a user name and password, and copy the **admin token** (`sla_…`) it shows once.
+Open `http://localhost:5050/sqlitedb/portal`, enter **its** setup code, choose a user name and password, and copy the **admin token** (`sla_…`) it shows once.
 
 ## 3. Set up DbManagement
 

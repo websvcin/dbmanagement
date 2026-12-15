@@ -37,7 +37,7 @@ app.MapDbManagement();
 - **An audit log** in which an edit shows, signed webhooks, quota requests, and daily backups of its own data.
 
 :::caution Status: pre-release
-Version `0.1.0-alpha.1`. SQLite databases are tested against a real SqLiteDb service. MySQL, PostgreSQL, SQL Server, Plesk, cPanel and LoginLink are covered by automated tests that use **simulated** servers. Try it on a test server first, and tell us what you find.
+Version `0.1.0-alpha.2`. SQLite databases are tested against a real SqLiteDb service. MySQL, PostgreSQL, SQL Server, Plesk, cPanel and LoginLink are covered by automated tests that use **simulated** servers. Try it on a test server first, and tell us what you find.
 :::
 
 ## Who it is for

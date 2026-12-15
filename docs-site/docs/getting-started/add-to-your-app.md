@@ -20,13 +20,13 @@ dotnet add package WebSvc.DbManagement --prerelease
 ```
 
 :::info Why `--prerelease`
-DbManagement is a pre-release (`0.1.0-alpha.1`). Without `--prerelease`, `dotnet add package` looks only for stable versions and says it cannot find one.
+DbManagement is a pre-release (`0.1.0-alpha.2`). Without `--prerelease`, `dotnet add package` looks only for stable versions and says it cannot find one.
 :::
 
 Or in your `.csproj`:
 
 ```xml
-<PackageReference Include="WebSvc.DbManagement" Version="0.1.0-alpha.1" />
+<PackageReference Include="WebSvc.DbManagement" Version="0.1.0-alpha.2" />
 ```
 
 Everything it depends on comes with it. See [The packages](packages).

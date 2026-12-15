@@ -5,6 +5,13 @@ slug: /changelog
 
 # Changelog
 
+## 0.1.0-alpha.2
+
+- The root address shows a public page that says what DbManagement is and leads to setup, sign-in or the console. It also works while the platform database is down. Turn it off with `HomePage`.
+- **Forgot your password?** on the sign-in page resets the local owner's password with a one-time code that only someone with access to the server can read.
+- Pages with keys and passwords no longer ask for your password again while you are signed in, and people who sign in through LoginLink no longer have to do so within 15 minutes. Restoring a backup still asks the local owner. Set `ConfirmMinutes` to bring a time limit back; `0` asks every time.
+- Carries its own description for SuiteApp.
+
 ## 0.1.0-alpha.1
 
 The first public pre-release.

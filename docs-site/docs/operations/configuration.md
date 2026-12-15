@@ -19,8 +19,10 @@ Every setting is optional. They live in the `DbManagement` section of `appsettin
 | Setting | Default | Meaning |
 |---|---|---|
 | `RootPath` | `/dbmanagement` | Where the product lives in the app. Lowercase letters, digits and hyphens, no slash at the end. Empty = the whole app |
+| `HomePage` | `true` | Shows a public page at the root address that says what the product is and leads to sign-in. `false` sends visitors straight to sign-in |
 | `DataPath` | `App_Data/dbmanagement` | The data folder. Use an absolute path outside the deployed app, or a volume |
 | `MasterKey` | made for you | The key that encrypts stored secrets: 32 bytes as base64. Set it to keep it out of the data folder |
+| `ConfirmMinutes` | empty | A time limit, in minutes, after which pages with secrets ask who you are again. Empty = being signed in is enough. `0` = ask every time |
 | `SetupCode` | one-time | Your own setup code instead of a generated one |
 | `JobsEnabled` | `true` | Background work: queued creates, removing deleted databases, measuring, webhooks, backups. Leave on |
 | `HostCheckMinutes` | `0` | Check every host on a timer. `0` = never: a host is contacted only when there is work. One that does not answer is marked down and checked again until it does |

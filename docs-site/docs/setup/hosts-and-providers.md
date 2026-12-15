@@ -60,7 +60,7 @@ On a Plesk or cPanel host, **Sign in to Plesk (or cPanel) automatically** opens 
 - **cPanel**: an account's API token cannot open a session, so add a **WHM** login (root or a reseller) with an API token when you add or edit the host. It is stored encrypted and used only for this button.
 - **Database servers** have no panel. You can add the address of phpMyAdmin, Adminer or pgAdmin to get a link to it; DbManagement cannot sign you in there.
 
-Before it opens, you confirm your DbManagement password (or, if you signed in through LoginLink, you must have signed in within the last 15 minutes). Every use is recorded in the audit log. The saved credentials never reach your browser, only the one-time session address does.
+Every use is recorded in the audit log. The saved credentials never reach your browser, only the one-time session address does.
 
 ## SqLiteDb
 
